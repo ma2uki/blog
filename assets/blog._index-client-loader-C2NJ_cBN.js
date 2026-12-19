@@ -1,0 +1,1 @@
+import{r as e,t}from"./post-NhLhlAv6.js";function n(){return{categories:t(),posts:e()}}export{n as clientLoader};

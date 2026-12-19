@@ -1,0 +1,1 @@
+import{t as e}from"./post-NhLhlAv6.js";function t({params:t}){let n=t.category;if(!n||!e().includes(n))throw new Response(`Not Found`,{status:404});return{category:n}}export{t as clientLoader};
