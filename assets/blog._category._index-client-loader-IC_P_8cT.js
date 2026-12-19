@@ -1,0 +1,1 @@
+import{r as e,t}from"./post-CrRq_OrU.js";function n({params:n}){let r=n.category;if(!r||!t().includes(r))throw new Response(`Not Found`,{status:404});return{category:r,posts:e(r)}}export{n as clientLoader};

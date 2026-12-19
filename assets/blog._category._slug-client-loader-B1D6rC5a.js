@@ -1,0 +1,1 @@
+import{n as e}from"./post-CrRq_OrU.js";function t({params:t}){let{category:n,slug:r}=t;if(!n||!r)throw new Response(`Not Found`,{status:404});let i=e(n,r);if(!i)throw new Response(`Not Found`,{status:404});return i}export{t as clientLoader};
